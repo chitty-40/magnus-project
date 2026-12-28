@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magnus - More Menu</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 25px;
+            background: #f4f6f9;
+        }
+
+        h2 {
+            color: #234b91;
+        }
+
+        .menu button {
+            padding: 12px 20px;
+            margin: 5px;
+            background: #315da8;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .menu button:hover {
+            background: #183d78;
+        }
+
+        #result, .section {
+            background: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        details {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+            color: #234b91;
+        }
+
+        input {
+            padding: 10px;
+            margin: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Magnus - More Menu</h2>
+
+<div class="menu">
+    <button onclick="showMenu('Autocomplete')">Autocomplete</button>
+    <button onclick="showMenu('Slider')">Slider</button>
+    <button onclick="showMenu('Popups')">Popups</button>
+    <button onclick="showMenu('Images')">Images</button>
+    <button onclick="showMenu('Links')">Links</button>
+    <button onclick="showMenu('Tooltips')">Tooltips</button>
+</div>
+
+<div id="result">
+    <h3>Welcome to Magnus</h3>
+    <p>Select any menu option.</p>
+</div>
+
+<div class="section">
+
+    <h2>Collapsible Content</h2>
+
+    <details>
+        <summary>Employee Details</summary>
+        <p>Employee Name: Kishore</p>
+        <p>Department: Development</p>
+    </details>
+
+    <details>
+        <summary>Company Details</summary>
+        <p>Company Name: Magnus</p>
+        <p>Technology: Full Stack Development</p>
+    </details>
+
+</div>
+
+<script>
+
+function showMenu(name) {
+
+    const result = document.getElementById("result");
+
+    if (name === "Autocomplete") {
+        result.innerHTML = `
+            <h3>Autocomplete</h3>
+            <input list="employees" placeholder="Search Employee">
+            <datalist id="employees">
+                <option value="Kishore">
+                <option value="Ravi">
+                <option value="Bindu">
+            </datalist>
+        `;
+    }
+
+    else if (name === "Slider") {
+        result.innerHTML = `
+            <h3>Slider</h3>
+            <input type="range" min="0" max="100"
+            oninput="document.getElementById('value').innerText=this.value">
+            <p>Value: <span id="value">50</span></p>
+        `;
+    }
+
+    else if (name === "Popups") {
+        alert("Welcome to Magnus!");
+        result.innerHTML = "<h3>Popup Working Successfully</h3>";
+    }
+
+    else if (name === "Images") {
+        result.innerHTML = `
+            <h3>Images</h3>
+            <p>Image section is working.</p>
+        `;
+    }
+
+    else if (name === "Links") {
+        result.innerHTML = `
+            <h3>Links</h3>
+            <a href="index.html">Go to Home Page</a>
+        `;
+    }
+
+    else if (name === "Tooltips") {
+        result.innerHTML = `
+            <h3>Tooltips</h3>
+            <button title="Employee Information">
+                Move mouse here
+            </button>
+        `;
+    }
+
+}
+
+</script>
+
+</body>
+</html>

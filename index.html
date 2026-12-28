@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magnus - Multiple Tabs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Multiple Tabs</h2>
+
+    <div class="tabs">
+        <button class="tab active" onclick="openTab('tab1', this)">Tab 1</button>
+        <button class="tab" onclick="openTab('tab2', this)">Tab 2</button>
+        <button class="tab" onclick="openTab('tab3', this)">Tab 3</button>
+    </div>
+
+    <div id="tab1" class="content active">
+        <h3>Tab 1 Content</h3>
+        <p>Welcome to the first tab.</p>
+    </div>
+
+    <div id="tab2" class="content">
+        <h3>Tab 2 Content</h3>
+        <p>Welcome to the second tab.</p>
+    </div>
+
+    <div id="tab3" class="content">
+        <h3>Tab 3 Content</h3>
+        <p>Welcome to the third tab.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
